@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的朋友 (MyFriend) · 隐私政策与技术支持</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #102030;
+      --muted: #52657a;
+      --border: rgba(16, 32, 48, 0.09);
+      --accent: #14728c;
+      --accent-soft: rgba(20, 114, 140, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #071222;
+        --card: #0e1c33;
+        --text: #f2f6fb;
+        --muted: #9eb3cc;
+        --border: rgba(255, 224, 158, 0.12);
+        --accent: #f8be58;
+        --accent-soft: rgba(248, 190, 88, 0.10);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.78;
+    }
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 26px; letter-spacing: -0.02em; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 28px; }
+    h2 { font-size: 17px; margin: 28px 0 10px; }
+    p, li { font-size: 15px; color: var(--text); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .note {
+      margin-top: 22px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--accent-soft);
+      font-size: 13.5px;
+      color: var(--text);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">MYFRIEND · 我的朋友</div>
+    <h1>隐私政策与技术支持（Privacy Policy &amp; Support）</h1>
+    <div class="meta">生效日期：2026年12月14日 · 适用应用：我的朋友 / MyFriend（iOS）</div>
+
+    <p>「我的朋友」（以下简称“本应用”）高度重视您的个人隐私与通讯录安全。本应用采用<strong>纯本机存储设计</strong>，不建立任何用户账户，不向开发者或第三方服务器上传您的好友信息与位置坐标，也不包含任何广告 SDK 或跨应用行为追踪代码。</p>
+
+    <h2>1. 我们收集的信息</h2>
+    <p><strong>我们不收集、不存储于云端、也不向任何第三方共享您的个人身份信息、通讯录或位置数据。</strong></p>
+    <ul>
+      <li>您手动添加或从通讯录导入的好友姓名、城市、备注、电话、头像缩略图与地图坐标，均仅保存在您本人设备的本地数据库（<code>SwiftData</code>）及系统偏好设置（<code>UserDefaults</code>）中。</li>
+      <li>您随时可以在应用内删除单个好友、清空示例数据，或通过卸载本应用彻底清除所有本地数据。</li>
+    </ul>
+
+    <h2>2. 系统权限说明</h2>
+    <ul>
+      <li><strong>位置信息权限（使用期间 · 可选）</strong>：仅用于在打开应用时将地图居中至您此刻所处位置，并实时在本地计算您与每位好友之间的直线距离。您的实时位置不会上传至开发者服务器。</li>
+      <li><strong>通讯录权限（可选）</strong>：仅在您主动点击「从通讯录点亮」并授权后，于本机读取联系人姓名、邮寄地址、公司/部门城市提示、手机号与头像缩略图，以帮助您一键点亮地图上的好友。本应用同时提供无需全量授权的「单选一位联系人」方式，充分尊重您的数据最小化选择。</li>
+      <li><strong>照片图库写入权限（可选）</strong>：仅在您主动点击「保存海报」时，用于将生成的脱敏“大江南北”星图纪念海报保存至系统相册，不会读取或访问您的相册照片。</li>
+    </ul>
+
+    <h2>3. 地图与地理编码服务说明</h2>
+    <p>本应用使用苹果系统原生 <strong>MapKit</strong> 与 <strong>CoreLocation</strong> 框架渲染地图瓦片，并在您主动搜索地点或拖动地图选点时调用系统原生地址解析服务（<code>MKLocalSearch</code> / <code>CLGeocoder</code>）。相关网络请求由苹果系统按其隐私政策直接处理，开发者无法获取您的查询记录。</p>
+
+    <h2>4. 第三方服务与数据共享</h2>
+    <p>本应用不接入任何第三方数据分析 SDK、广告 SDK 或社交追踪组件，绝不出售、出租或向任何第三方共享您的任何数据。</p>
+
+    <h2>5. 隐私保护提醒与技术支持</h2>
+    <div class="note">
+      <strong>脱敏海报承诺：</strong>当您使用「星图纪念海报」功能生成分享图片时，本应用会自动隐藏全部好友姓名与精确街道坐标，仅呈现温暖的城市光点与城市统计数字。<br /><br />
+      <strong>技术支持与联系开发者：</strong>如您在使用「我的朋友」过程中遇到任何问题、有功能建议或隐私疑问，欢迎发送邮件至 <a href="mailto:errior@gmail.com">errior@gmail.com</a>，我们将尽快回复。
+    </div>
+
+    <footer>
+      © 2026 我的朋友（MyFriend）· Zhiguo Zhao
+    </footer>
+  </main>
+</body>
+</html>
